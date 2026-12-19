@@ -4,3 +4,9 @@ _site
 _build
 *.exe
 .DS_Store
+.claude/
+.graphify/
+graphify-out/
+.vscode/
+.tools/
+MiniML_Exception_Handling_Report.pdf

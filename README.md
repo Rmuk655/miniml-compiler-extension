@@ -2,8 +2,6 @@
 
 An extension of **MiniML**, the small statically typed functional language from the [Programming Languages Zoo](https://github.com/andrejbauer/plzoo) (by Andrej Bauer and Matija Pretnar; their license is in `LICENSE.txt`). This fork adds division and an exception-handling system with `raise` and `try ... with`, carried through every stage of the compiler.
 
-Course project for Software Development Fundamentals, IIT Hyderabad. The project report is `SDF_Miniml_Project_Report.pdf`.
-
 ## What was added
 
 | Stage | File | Change |
